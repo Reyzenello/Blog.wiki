@@ -10,6 +10,7 @@ Blog focused on my interest:
 
 
 Right now the available articles you can check are:
+* AWS concepts 
      * Solution Architect: What is that?
      * Roadmap on how to achieve the SAA-03
 
